@@ -14,5 +14,8 @@ Site estático em HTML, CSS e JavaScript próprios, sem plataforma. Publicado gr
 ## Editar
 Abrir `https://ligiapereira2089-beep.github.io/facobil-site/admin/` e entrar com a chave de acesso (instruções no próprio painel).
 
+## Tirar do ar e voltar a pôr
+Em `conteudo/estado.json`, `"no_ar": false` mostra só o aviso "Site em preparação"; `"no_ar": true` volta a mostrar o site. O painel funciona nos dois casos, mas com o site fora do ar o botão **Publicar** só guarda o conteúdo, não o mostra ao público.
+
 ## Construir localmente (opcional)
 `node gerador/construir.mjs` gera o site em `_site/`.
